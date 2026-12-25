@@ -18,10 +18,9 @@
 **[TIERON](https://github.com/micle1742-glitch/chzzk-tft)** (개인, 2026.09 ~ 11, 개발 완료)<br>
 치지직으로 로그인해 TFT 티어를 방송 화면에 띄우는 서비스입니다. Riot 계정이 본인 것인지 확인하는 기능을 직접 설계했습니다.
 
-**[프론트엔드 작업 모음](https://frontend-works-six.vercel.app)** (개인, 2026.12)<br>
+**프론트엔드 작업 모음** (개인, 2026.12)<br>
+https://frontend-works-six.vercel.app<br>
 그동안 만든 웹 화면을 3D 상자로 돌려 보는 사이트입니다. 가상의 공예 박물관 사이트인 결 공예관도 여기서 볼 수 있습니다.
-
-<a href="https://frontend-works-six.vercel.app"><img src="images/frontend-works.jpg" width="640" alt="프론트엔드 작업 모음 첫 화면. 3D 상자에 결 공예관 화면이 보인다"></a>
 
 **[PocketHub](https://github.com/micle1742-glitch/PocketHub-SeSAC)** (5인 백엔드 팀, 2026.11)<br>
 Git을 몰라도 커밋, PR, 리뷰를 할 수 있는 협업 플랫폼입니다. Task API와 공통 예외 처리를 맡았습니다.
