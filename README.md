@@ -19,8 +19,8 @@
 치지직으로 로그인해 TFT 티어를 방송 화면에 띄우는 서비스입니다. Riot 계정이 본인 것인지 확인하는 기능을 직접 설계했습니다.
 
 **프론트엔드 작업 모음** (개인, 2026.12)<br>
-https://frontend-works-six.vercel.app<br>
-그동안 만든 웹 화면을 3D 상자로 돌려 보는 사이트입니다. 가상의 공예 박물관 사이트인 결 공예관도 여기서 볼 수 있습니다.
+사이트: https://frontend-works-six.vercel.app<br>
+노션: https://app.notion.com/p/43e33f1e934681c89969cb7e0f7791ed
 
 **[PocketHub](https://github.com/micle1742-glitch/PocketHub-SeSAC)** (5인 백엔드 팀, 2026.11)<br>
 Git을 몰라도 커밋, PR, 리뷰를 할 수 있는 협업 플랫폼입니다. Task API와 공통 예외 처리를 맡았습니다.
