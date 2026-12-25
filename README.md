@@ -1,60 +1,34 @@
-<div align="center">
+## 조영동
 
+실제로 불편한 점을 찾고, 그것을 개선하는 개발자입니다.<br>
+만든 것을 실제로 배포하고, 쓰는 사람의 반응까지 보는 것이 목표입니다.
 
-### 🌱 About Me
+청년취업사관학교에서 AI Agent 풀스택 개발을 배우며, 팀 프로젝트 **MARKER**를 만들고 있습니다.
 
-🔨 지금 만드는 것 · **TIERON**<br>
-📚 지금 배우는 것 · **AI Agent 풀스택 개발**<br>
-🎯 목표 · **만든 걸 실제로 배포하고, 쓰는 사람 반응까지 보는 것**
+프로젝트별 자세한 과정은 [노션 포트폴리오](https://app.notion.com/p/43e33f1e934681df9361f8ae7c112b93)에 정리했습니다.
 
-<img src="https://img.shields.io/badge/NOW%20BUILDING-TIERON-2DD4BF?style=flat-square" />
-<img src="https://img.shields.io/badge/LEARNING-AI%20Agent-3178C6?style=flat-square" />
+### 프로젝트
 
----
+**[MARKER](https://github.com/marker-agent/marker)** (5인 팀, 2026.11 ~ 진행 중)<br>
+챗봇에게 사람 대신 질문을 던지고, 답이 문서와 맞는지 근거를 찾아 채점하는 검증 에이전트입니다.
 
-### 🎮 Featured Project
+**[이음](https://github.com/micle1742-glitch/ieum-ai-matching)** (6인 팀, 2026.10 ~ 11, 청년취업사관학교 해커톤 본선 장려상)<br>
+교육 수료생에게 맞는 채용 공고를 먼저 찾아 보내 주는 사후관리 서비스입니다. 저는 역량 프로필 추출과 공고 추천, 매칭 평가를 맡았습니다.
 
-<h3>TIERON</h3>
-<i>치지직 계정으로 로그인해 Riot 게임 정보를 연동하는 웹 서비스</i>
-<br><br>
+**[TIERON](https://github.com/micle1742-glitch/chzzk-tft)** (개인, 2026.09 ~ 11, 개발 완료)<br>
+치지직으로 로그인해 TFT 티어를 방송 화면에 띄우는 서비스입니다. Riot 계정이 본인 것인지 확인하는 기능을 직접 설계했습니다.
 
-<a href="https://github.com/micle1742-glitch/chzzk-tft"><img src="https://img.shields.io/badge/Repository-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+**프론트엔드 작업 모음** (개인, 2026.12)<br>
+사이트: https://frontend-works-six.vercel.app<br>
+노션: https://app.notion.com/p/43e33f1e934681c89969cb7e0f7791ed
 
-<br><br>
+**[PocketHub](https://github.com/micle1742-glitch/PocketHub-SeSAC)** (5인 백엔드 팀, 2026.11)<br>
+Git을 몰라도 커밋, PR, 리뷰를 할 수 있는 협업 플랫폼입니다. Task API와 공통 예외 처리를 맡았습니다.
 
-<table>
-  <tr>
-    <th>핵심 기능</th>
-    <th>사용 기술</th>
-  </tr>
-  <tr>
-    <td>• 치지직 OAuth 로그인<br>• Riot API 연동<br>• 배포 완료</td>
-    <td>
-      <code>Next.js</code> 페이지 구성과 API 라우트<br>
-      <code>TypeScript</code> API 응답 데이터 타입 관리<br>
-      <code>Vercel</code> 배포
-    </td>
-  </tr>
-</table>
+### 사용 기술
 
----
-
-### 🛠️ Tech Stack
-
-**Frontend**<br>
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
-<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
-<img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" />
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
-<img src="https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css&logoColor=white" />
-
-**Tools**<br>
-<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
-<img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" />
-<img src="https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" />
-<img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" />
-
-
-
-</div>
+- 프론트엔드: TypeScript, JavaScript, React, Next.js
+- 백엔드: Java, Spring Boot, Python, FastAPI
+- AI: Gemini API, LLM 평가 설계
+- DB: MySQL, Supabase
+- 협업: Git, GitHub Actions
