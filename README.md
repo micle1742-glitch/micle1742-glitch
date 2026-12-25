@@ -17,7 +17,7 @@
 
 <p><img src="images/ieum.png" width="640" alt="이음 수료생 화면. 맞춤 공고 3개와 추천 이유가 보인다"></p>
 
-**[TIERON](https://github.com/micle1742-glitch/chzzk-tft)** (개인, 2026.09 ~ 11)<br>
+**[TIERON](https://github.com/micle1742-glitch/chzzk-tft)** (개인, 2026.09 ~ 11, 개발 완료)<br>
 치지직으로 로그인해 TFT 티어를 방송 화면에 띄우는 서비스입니다. Riot 계정이 본인 것인지 확인하는 기능을 직접 설계했습니다.
 
 **[프론트엔드 작업 모음](https://frontend-works-six.vercel.app)** (개인, 2026.12)<br>
@@ -30,7 +30,7 @@ Git을 몰라도 커밋, PR, 리뷰를 할 수 있는 협업 플랫폼입니다.
 
 ### 사용 기술
 
-- 프론트엔드: JavaScript, React, Next.js
+- 프론트엔드: TypeScript, JavaScript, React, Next.js
 - 백엔드: Java, Spring Boot, Python, FastAPI
 - AI: Gemini API, LLM 평가 설계
 - DB: MySQL, Supabase
