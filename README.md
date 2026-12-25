@@ -15,8 +15,6 @@
 **[이음](https://github.com/micle1742-glitch/ieum-ai-matching)** (6인 팀, 2026.10 ~ 11, 청년취업사관학교 해커톤 본선 장려상)<br>
 교육 수료생에게 맞는 채용 공고를 먼저 찾아 보내 주는 사후관리 서비스입니다. 저는 역량 프로필 추출과 공고 추천, 매칭 평가를 맡았습니다.
 
-<p><img src="images/ieum.png" width="640" alt="이음 수료생 화면. 맞춤 공고 3개와 추천 이유가 보인다"></p>
-
 **[TIERON](https://github.com/micle1742-glitch/chzzk-tft)** (개인, 2026.09 ~ 11, 개발 완료)<br>
 치지직으로 로그인해 TFT 티어를 방송 화면에 띄우는 서비스입니다. Riot 계정이 본인 것인지 확인하는 기능을 직접 설계했습니다.
 
